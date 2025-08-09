@@ -1,0 +1,6 @@
+javaapplication3.NewJFrame$1
+javaapplication3.NewJFrame$2
+javaapplication3.NewJFrame$3
+javaapplication3.NewJFrame$4
+javaapplication3.NewJFrame$5
+javaapplication3.NewJFrame
